@@ -2,7 +2,9 @@
 
 A team-built travel application for exploring destinations in Vietnam, planning trips, and discovering travel information. The project combines a Flutter user app and web admin interface with Supabase services and a Python recommendation and trip-planning service.
 
-> **Portfolio snapshot:** This repository is a public snapshot of a collaborative project, published by [Novem07](https://github.com/Novem07). The original team repository is private, so its commit history is not included here. The contributions below are based on commits authored by Novem07 in the original `final` branch; other contributors also built and integrated parts of the project.
+> **BA Case Study & Portfolio:** View the full Business Analysis documentation (PRD, Content Freshness state machine, Stripe checkout audit, and 13-case UAT checklist) at [Hello Vietnam BA Case Study](https://caophamhoangthai.notion.site/4241c7e5520f81f5a14ff04d71e4f937) | [Full BA Portfolio](https://caophamhoangthai.notion.site/4241c7e5520f8143ace2d3f47546f59d).
+>
+> **Portfolio snapshot:** This repository is a personal mirror and documentation snapshot of our VNU-HCM graduation team project (original team repository with full commit history: [altheatomic/hello-vietnam](https://github.com/altheatomic/hello-vietnam), Feb–Aug 2026). The contributions below reflect work authored by [Novem07](https://github.com/Novem07) in the original `final` branch alongside other team members.
 
 ## Features
 
